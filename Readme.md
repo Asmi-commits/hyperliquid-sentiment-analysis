@@ -75,6 +75,27 @@ python trade_analytics.py coin HYPE
 ```
 
 ---
+## Sample Output
 
+<img width="866" height="421" alt="Screenshot 2026-04-22 at 3 07 52 AM" src="https://github.com/user-attachments/assets/5ac139a0-7f48-42fd-a1b5-1f0bb0844ba7" />
+
+<img width="866" height="357" alt="Screenshot 2026-04-22 at 3 15 41 AM" src="https://github.com/user-attachments/assets/3331eb2d-cff6-4fd3-aa36-912d8da88b94" />
+
+
+<img width="866" height="444" alt="Screenshot 2026-04-22 at 3 15 57 AM" src="https://github.com/user-attachments/assets/ee8293de-f303-4f3e-9bfc-8b1fa6c41630" />
+
+<img width="893" height="404" alt="Screenshot 2026-04-22 at 3 17 23 AM" src="https://github.com/user-attachments/assets/5e8af371-4fe2-47ab-a59f-1a49df7a897b" />
+
+
+<img width="893" height="448" alt="Screenshot 2026-04-22 at 3 17 37 AM" src="https://github.com/user-attachments/assets/a674d007-b264-48bf-9e15-c8c640ac8998" />
+
+<img width="893" height="575" alt="Screenshot 2026-04-22 at 9 52 06 AM" src="https://github.com/user-attachments/assets/68b42133-7286-4ee0-abe3-cb7eed7dac91" />
+
+
+<img width="893" height="464" alt="Screenshot 2026-04-22 at 9 52 20 AM" src="https://github.com/user-attachments/assets/47fe56bc-a7b8-4ce6-91be-c9c70508fca0" />
+
+
+
+<img width="893" height="427" alt="Screenshot 2026-04-22 at 9 53 00 AM" src="https://github.com/user-attachments/assets/ea359278-37c5-4ca9-b9f4-d03c887fdf6f" />
 
 ```
